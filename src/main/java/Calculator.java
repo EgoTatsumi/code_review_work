@@ -16,5 +16,6 @@ public class Calculator {
     }
     public int solver(){
         return dif(times(add(2, 3), 4), div(10, 2));
+        return add(div(dif(20, 8), 3), times(5, 2));
     }
 }

@@ -3,6 +3,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 class CalculatorTest {
+    Calculator calculator = new Calculator();
 
     Calculator calculator = new Calculator();
 
@@ -34,5 +35,6 @@ class CalculatorTest {
     @Test
     void solver() {
         assertEquals(15, calculator.solver());
+        assertEquals(14, calculator.solver());
     }
 }
